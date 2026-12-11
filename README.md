@@ -1,20 +1,75 @@
-# Anastasia Ivanova | AI Automation Engineer & n8n Developer
+# Hi, I'm Anastasia 👋
 
-I build workflows that connect business tools through APIs and use language models where the work involves unstructured text. Document translation is one example. After about ten years translating between English and Russian, I knew which parts of a scanned invoice I needed back in editable form, down to the last line item.
+## AI Automation Engineer | Workflow & Solution Design
 
-I trained and worked in software QA in 2023–2024 and began building low-code automations in early 2025. My QA work included functional and API testing, documenting defects and checking edge cases. I bring that practice to automation by comparing workflow outputs against their inputs and recording where they differ.
+I design and build end-to-end automation solutions that combine AI, business logic, API integrations and data processing.
 
-Across client work, prototypes and independent projects, I’ve built 44 n8n workflows across 17 automation projects, with approximately 850 workflow nodes in total.
+My work covers the automation development lifecycle — from understanding business requirements and evaluating technical feasibility to designing workflows, implementing integrations, testing and troubleshooting.
 
-## What I work with
+My experience spans multiple domains, including Document AI, AI Search Visibility (SEO/GEO), IoT monitoring, fintech, B2B lead generation, automated reporting and data analytics.
 
-- **Workflow design and integration** — n8n, REST APIs, webhooks, JavaScript and Telegram bots.
-- **Documents and language models** — Google Vision AI for OCR, Gemini and OpenAI for text processing.
-- **Data and operations** — PostgreSQL, Airtable, Google Sheets and Docker for self-hosted n8n.
-- **Testing** — Postman, Swagger, cURL and SQL for checking requests, responses and stored data.
+## Experience in Numbers
+
+| Automation Projects | n8n Workflows Built | Workflow Nodes |
+| :---: | :---: | :---: |
+| **17** | **44** | **~850** |
+
+Across client projects, independent developments and prototypes.
+
+## What I Do
+
+- **Solution Design** — business process analysis, workflow architecture, technical feasibility assessment and tool selection.
+- **AI Automation** — LLM integration, AI agents, structured output generation and AI-powered data processing.
+- **Workflow Development** — multi-step workflows, conditional logic, scheduled processes and event-driven automation.
+- **System Integration** — REST APIs, webhooks, databases and third-party platforms.
+- **Data Processing** — extraction, transformation, validation, aggregation and automated reporting.
+- **Reliability & Optimization** — error handling, edge-case analysis, debugging and API cost optimization.
+
+## Technology Stack
+
+| Area | Technologies |
+| --- | --- |
+| Automation | n8n |
+| AI & LLMs | OpenAI, Gemini, DeepSeek, Perplexity, GigaChat |
+| Development | JavaScript, Python scripts, Cursor, MCP |
+| Integration | REST APIs, webhooks, Telegram Bot API |
+| Data & Storage | PostgreSQL, Airtable, Google Sheets |
+| Document AI | Google Vision AI, OCR, HTML |
+| Infrastructure | Docker, Traefik, self-hosted n8n |
+| Testing | Postman, Swagger, cURL, SQL |
+
+## My Engineering Approach
+
+I focus on understanding the business problem before choosing the technology. I aim to build solutions that are practical, maintainable and proportionate to the task.
+
+I consider not only whether an automation works, but also how it handles unexpected inputs, failures, data inconsistencies and operational costs.
+
+My software QA experience informs my approach to data validation, edge cases, error handling and workflow reliability.
 
 ## Featured Projects
 
-**AI Document Translator** turns a scanned PDF sent through Telegram into an editable translation. I designed it for my own translation assignments. The case study follows one synthetic invoice from scan to translated tables, including the amounts and identifiers I checked. [Read the technical case study](https://github.com/ainastasia/ai-document-translator)
+### AI Document Translator
 
-I’m open to remote opportunities, freelance projects and long-term contracts. [Connect on LinkedIn](https://www.linkedin.com/in/anastasia-ivanova-itqa/)
+An automated Telegram-based document processing workflow combining OCR, LLM-powered translation and editable document reconstruction.
+
+Originally designed and implemented to solve a real problem in my professional translation practice.
+
+**Key features:**
+
+- OCR processing of scanned PDFs without a text layer
+- LLM-powered translation and structured HTML generation
+- Table and document structure reconstruction
+- Asynchronous OCR processing and status polling
+- Automated delivery of editable documents via Telegram
+
+**Tech stack:** n8n · Google Vision AI · Google Cloud Storage · Gemini · JavaScript · Telegram API
+
+[Technical Case Study, Workflow Architecture & Video Demo](https://github.com/ainastasia/ai-document-translator)
+
+## Let's Connect
+
+Open to remote engineering roles, freelance projects and long-term collaborations.
+
+I'm particularly interested in projects involving AI integration, business process automation, complex workflows and data-driven solutions.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/anastasia-ivanova-itqa/)
