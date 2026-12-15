@@ -66,6 +66,12 @@ Originally designed and implemented to solve a real problem in my professional t
 
 [Technical Case Study, Workflow Architecture & Video Demo](https://github.com/ainastasia/ai-document-translator)
 
+### AI Search Visibility & GEO Monitoring
+
+This system tracks which brands AI assistants mention and which sites they cite. I built the monitoring and reporting workflows in n8n so a client could compare competitors and plan content.
+
+[Read the technical case study](https://github.com/ainastasia/ai-search-visibility-monitoring)
+
 ## Let's Connect
 
 Open to remote engineering roles, freelance projects and long-term collaborations.
